@@ -124,3 +124,4 @@ No, each company file holds one financial year sequence. Start a new file or rol
 Accountedge is a product of the Accountedge team. Windows is a trademark of Microsoft Corporation. Screens, menu paths, and file formats may differ between desktop editions and releases, so check the in-app help for your installed version.
 
 <!-- m:e6bd139fb0 -->
+
